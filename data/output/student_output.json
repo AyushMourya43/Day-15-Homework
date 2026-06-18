@@ -1,0 +1,54 @@
+{
+    "students": [
+        {
+            "id": "1",
+            "name": "Rahul",
+            "maths": 85,
+            "science": 90,
+            "english": 88,
+            "total": 263,
+            "percentage": 87.67,
+            "grade": "B"
+        },
+        {
+            "id": "2",
+            "name": "Amit",
+            "maths": 78,
+            "science": 0,
+            "english": 80,
+            "total": 158,
+            "percentage": 52.67,
+            "grade": "D"
+        },
+        {
+            "id": "3",
+            "name": "Neha",
+            "maths": 95,
+            "science": 92,
+            "english": 96,
+            "total": 283,
+            "percentage": 94.33,
+            "grade": "A"
+        },
+        {
+            "id": "4",
+            "name": "Priya",
+            "maths": 0,
+            "science": 85,
+            "english": 89,
+            "total": 174,
+            "percentage": 58.0,
+            "grade": "D"
+        },
+        {
+            "id": "5",
+            "name": "Karan",
+            "maths": 70,
+            "science": 75,
+            "english": 0,
+            "total": 145,
+            "percentage": 48.33,
+            "grade": "D"
+        }
+    ]
+}
